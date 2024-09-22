@@ -13,4 +13,4 @@
 
 Как запустить IntelliJ IDEA после скачивания и распаковки, читайте в ["Инструкции по запуску IntelliJ IDEA"](Guide_Idea_Run).
 
-Как создать проект в IntelliJ IDEA, читайте в этой [инструкции](Guide_Idea_Project_Create).
+Как создать проект в IntelliJ IDEA, читайте в ["Инструкции по созданию проекта в IntelliJ IDEA"](Guide_Idea_Project_Create).
