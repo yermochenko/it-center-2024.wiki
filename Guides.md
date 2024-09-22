@@ -9,7 +9,7 @@
 
 Самые популярные IDE для разработки на Java: IntelliJ IDEA (от компании JetBrains), Eclipse (от ассоциации The Eclipse Foundation), NetBeans (от организации Apache Software Foundation). На курсе рекомендовано использовать IntelliJ IDEA. Как скачать и установить бесплатную версию IntelliJ IDEA Community Edition, читайте в ["Инструкции по установке IntelliJ IDEA (Community Edition)"](Guide_Idea_Install).
 
-Если JDK был установлен скачивание ZIP-архива, то для запуска IntelliJ IDEA с использованием этого JDK необходимо настроить переменную окружения в соответствии с этой [инструкцией](Guide_IDEA_JDK_Variable_Set).
+Если JDK был установлен скачивание ZIP-архива, то для запуска IntelliJ IDEA с использованием этого JDK необходимо настроить переменную окружения в соответствии с ["Инструкцией по установке переменной окружения для запуска IntelliJ IDEA"](Guide_IDEA_JDK_Variable_Set).
 
 Как запустить IntelliJ IDEA после скачивания и распаковки, читайте в этой [инструкции](Guide_Idea_Run).
 
