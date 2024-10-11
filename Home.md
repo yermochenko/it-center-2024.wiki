@@ -7,3 +7,4 @@
 3. [Типы данных и переменные](Summary_Types_and_Variables)
 4. [Консольный форматированный вывод](Summary_Console_Formatted_Output)
 5. [Консольный ввод](Summary_Console_Input)
+6. [Арифметические операции](Summary_Arithmetic_Operations)
