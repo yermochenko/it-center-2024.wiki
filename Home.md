@@ -6,3 +6,4 @@
 2. [Консольный вывод](Summary_Console_Output)
 3. [Типы данных и переменные](Summary_Types_and_Variables)
 4. [Консольный форматированный вывод](Summary_Console_Formatted_Output)
+5. [Консольный ввод](Summary_Console_Input)
