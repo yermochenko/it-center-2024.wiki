@@ -5,3 +5,4 @@
 1. [Инструкции по установке, настройке и использованию необходимых программ](Guides)
 2. [Консольный вывод](Summary_Console_Output)
 3. [Типы данных и переменные](Summary_Types_and_Variables)
+4. [Консольный форматированный вывод](Summary_Console_Formatted_Output)
