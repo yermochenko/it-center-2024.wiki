@@ -41,4 +41,6 @@ System.out.println("Путь к файлу с книгой Барри Бёрда
 C:\books\java.pdf
 ```
 
+Можно ознакомиться с полным [примером вывода в консоль](../../blob/main/example-01-hello-world/src/Main.java).
+
 Кстати, упомянутую книгу можно приобрести в Интернет-магазине [OZON: Для "чайников" Java. 7-е изд | Берд Барри](https://ozon.by/product/dlya-chaynikov-java-7-e-izd-berd-barri-240689021/).
