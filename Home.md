@@ -8,3 +8,7 @@
 4. [Консольный форматированный вывод](Summary_Console_Formatted_Output)
 5. [Консольный ввод](Summary_Console_Input)
 6. [Арифметические операции](Summary_Arithmetic_Operations)
+
+## Практика
+
+1. [Задание №1: Арифметические выражения](Practice_Task_1_Arithmetic_Expression)
