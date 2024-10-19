@@ -12,3 +12,4 @@
 ## Практика
 
 1. [Задание №1: Арифметические выражения](Practice_Task_1_Arithmetic_Expression)
+2. [Задание №1(1)*: Подбор паролей](Practice_Task_1_1_Brute_Force_Passwords)
