@@ -15,3 +15,4 @@
 1. [Задание №1: Арифметические выражения](Practice_Task_1_Arithmetic_Expression)
 2. [Задание №1(1)*: Подбор паролей](Practice_Task_1_1_Brute_Force_Passwords)
 3. [Задание №2: Оператор ветвления `if`](Practice_Task_2_If_Statement)
+4. [Задание №2(1)*: Игра «Камень, ножницы, бумага, ящерица, Спок»](Practice_Task_2_1_Game_Rock_Paper_Scissors_Lizard_Spock)
