@@ -8,6 +8,7 @@
 4. [Консольный форматированный вывод](Summary_Console_Formatted_Output)
 5. [Консольный ввод](Summary_Console_Input)
 6. [Арифметические операции](Summary_Arithmetic_Operations)
+7. [Полезные математические функции](Summary_Math_And_Random)
 
 ## Практика
 
