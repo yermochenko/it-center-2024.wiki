@@ -10,6 +10,7 @@
 6. [Арифметические операции](Summary_Arithmetic_Operations)
 7. [Полезные математические функции](Summary_Math_And_Random)
 8. [Операторы сравнения](Summary_Comparison_Operators)
+9. [Оператор ветвления](Summary_Branching_Operator)
 
 ## Практика
 
