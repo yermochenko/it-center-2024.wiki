@@ -20,3 +20,4 @@
 4. [Задание №2(1)*: Игра «Камень, ножницы, бумага, ящерица, Спок»](Practice_Task_2_1_Game_Rock_Paper_Scissors_Lizard_Spock)
 5. [Задание №2(2)*: Проверка хода шахматных фигур](Practice_Task_2_2_Checking_Chess_Figures_Moving)
 6. [Задание №3: Оператор цикла `while`](Practice_Task_3_While_Statement)
+7. [Задание №3(1)*: Простейшая банковская система](Practice_Task_3_1_Bank_System)
