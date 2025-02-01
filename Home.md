@@ -22,3 +22,4 @@
 6. [Задание №3: Оператор цикла `while`](Practice_Task_3_While_Statement)
 7. [Задание №3(1)*: Простейшая банковская система](Practice_Task_3_1_Bank_System)
 8. [Задание №4: Методы](Practice_Task_4_Methods)
+9. [Задание №4(1)*: Использование методов в простейшей банковской системе](Practice_Task_4_1_Using_Methods_In_Bank_System)
