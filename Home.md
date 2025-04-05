@@ -24,3 +24,6 @@
 8. [Задание №4(1): Методы: модификация программы сражения персонажей](Practice_Task_4_1_Methods_Character_Fight_Program_Refactoring)
 9. [Задание №4(2): Методы: реализация теста](Practice_Task_4_2_Methods_Test_Implementation)
 10. [Задание №4(3)*: Использование методов в простейшей банковской системе](Practice_Task_4_3_Using_Methods_In_Bank_System)
+11. [Задание №5(1): Классы и объекты: управление солдатом](Practice_Task_5_1_Classes_And_Objects_Soldier)
+12. [Задание №5(2): Классы и объекты: управление солдатом](Practice_Task_5_2_Classes_And_Objects_Soldier)
+13. [Задание №5(3): Классы и объекты: модификация программы сражения персонажей](Practice_Task_5_3_Classes_And_Objects_Character_Fight_Program_Refactoring)
