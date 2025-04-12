@@ -27,3 +27,4 @@
 11. [Задание №5(1): Классы и объекты: управление солдатом](Practice_Task_5_1_Classes_And_Objects_Soldier)
 12. [Задание №5(2): Классы и объекты: управление солдатом](Practice_Task_5_2_Classes_And_Objects_Soldier)
 13. [Задание №5(3): Классы и объекты: модификация программы сражения персонажей](Practice_Task_5_3_Classes_And_Objects_Character_Fight_Program_Refactoring)
+14. [Задание №5(4): Классы и объекты: управление солдатом](Practice_Task_5_4_Classes_And_Objects_Soldier)
